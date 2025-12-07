@@ -19,7 +19,10 @@ It allows clients to securely manage their finances online and enables an admin 
 - View dashboard summary
 
 ### Admin
-- Login using secure admin PIN
+- Login using secure admin PIN the admins account
+- username: admin
+password: adminpass
+  admin pin: 1234
 - View all clients
 - Edit client last name and account status
 - Activate or deactivate accounts
